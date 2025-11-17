@@ -1,0 +1,57 @@
+{
+  "posts": [
+    {
+      "id": "8ea376cd-a26b-46d0-bf57-b16e35cf3c46",
+      "imageUrl": "http://localhost:5000/uploads/1763404157684-07a18380-2917-49e3-8819-1d6bcba3d0b4.jpg",
+      "caption": "Check out this amazing Ferrari! 🏎️ #Ferrari #Luxury #Speed",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "status": "success",
+          "postId": "instagram_c103461f-f51d-4d1c-9fe5-b6118ee3c835",
+          "metrics": {
+            "likes": 1524,
+            "comments": 18,
+            "shares": 8,
+            "reach": 1676,
+            "impressions": 7895,
+            "clicks": 204,
+            "engagementRate": "13.27"
+          },
+          "postedAt": "2025-11-17T18:29:28.736Z"
+        },
+        {
+          "platform": "facebook",
+          "status": "success",
+          "postId": "facebook_f69fd147-380e-4200-b4ab-14d6b6a4b829",
+          "metrics": {
+            "likes": 868,
+            "comments": 21,
+            "shares": 73,
+            "reach": 2535,
+            "impressions": 4234,
+            "clicks": 137,
+            "engagementRate": "22.15"
+          },
+          "postedAt": "2025-11-17T18:29:28.736Z"
+        },
+        {
+          "platform": "twitter",
+          "status": "success",
+          "postId": "twitter_1db2c482-e5c9-4214-b97b-13aa41fcf259",
+          "metrics": {
+            "likes": 599,
+            "comments": 9,
+            "shares": 76,
+            "reach": 4443,
+            "impressions": 2490,
+            "clicks": 164,
+            "engagementRate": "32.17"
+          },
+          "postedAt": "2025-11-17T18:29:28.736Z"
+        }
+      ],
+      "createdAt": "2025-11-17T18:29:28.736Z"
+    }
+  ]
+}

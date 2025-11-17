@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+}
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 10px 20px;
+  z-index: 1000;
+}
+.header nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+.header .btn {
+  background: red;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+}
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+.hero video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.hero-text {
+  z-index: 2;
+}
+.models, .news {
+  padding: 60px 20px;
+  text-align: center;
+}
+.carousel img {
+  width: 30%;
+  margin: 10px;
+  border-radius: 10px;
+}
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.footer {
+  padding: 20px;
+  background: #000;
+  text-align: center;
+  color: gray;
+}
